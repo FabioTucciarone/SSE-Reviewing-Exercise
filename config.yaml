@@ -1,0 +1,8 @@
+grid_size: 101            # number of points per side (N×N)
+dx: 1.0                   # spatial step (same in x and y)
+alpha: 1.0                # thermal diffusivity
+dt_factor: 0.2           # multiplies dx²/(4·alpha) for stability
+time_steps: 100
+circle_radius: 5         # in grid cells
+initial_temp: 1.0        # temperature inside the circle
+output_file: results/heat_solution.png   # <‑ gewünschter Speicherort
